@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo 'no install needed'",
+  "buildCommand": "if command -v python3 >/dev/null 2>&1; then python3 scripts/build_web.py; else echo 'python3 not found: using committed web/feed.json'; fi",
+  "outputDirectory": "web"
+}

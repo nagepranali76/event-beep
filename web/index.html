@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fresher Jobs</title>
+  <meta name="description" content="Entry-level and fresher jobs across India, filterable by city and role.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to jobs</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <h1>Fresher Jobs</h1>
+      <p class="tagline">Roles open to freshers and candidates with up to 1 year of experience.</p>
+    </div>
+  </header>
+
+  <form class="controls" role="search" aria-label="Filter jobs">
+    <div class="wrap controls-row">
+      <div class="field field-search">
+        <label for="q">Role</label>
+        <input id="q" name="q" type="search" placeholder="e.g. analyst, backend" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div class="field field-city">
+        <label for="city">City</label>
+        <select id="city" name="city">
+          <option value="">All cities</option>
+        </select>
+      </div>
+    </div>
+  </form>
+
+  <main id="results" class="wrap" tabindex="-1">
+    <p id="status" class="status" role="status" aria-live="polite">Loading jobs…</p>
+    <ul id="jobs" class="jobs" aria-label="Jobs"></ul>
+    <div id="empty" class="empty" hidden>
+      <p class="empty-title">No jobs match these filters.</p>
+      <p>Try a different role or city.</p>
+      <button type="button" id="clear" class="btn">Clear filters</button>
+    </div>
+  </main>
+
+  <template id="job-card">
+    <li class="job">
+      <article>
+        <h2 class="job-title"></h2>
+        <p class="job-company"></p>
+        <ul class="job-meta">
+          <li class="job-city"></li>
+          <li><time class="job-date"></time></li>
+        </ul>
+        <div class="job-foot">
+          <span class="badge"></span>
+          <a class="apply" target="_blank" rel="noopener noreferrer">View job<span class="visually-hidden"></span> <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
